@@ -1,3 +1,5 @@
+> **THIS IS AN EXAMPLE ONLY. DO NOT MODIFY FOR YOUR OWN WRITING. COPY IT AS A PERSONAL REPO.**
+
 # Writing
 
 A repository for professional thought leadership content. Organize your writing across LinkedIn posts, blog articles, academic papers, and presentations in one structured, AI-assisted workspace.
